@@ -1,2 +1,6 @@
 # Open-Sky
-a antenna that can listen to the X-band (8-10ghz) for reciving space photos
+
+the project is structred around the NOAA-21 a satellite that goes around the world and it go frequentlly in europe,
+
+> Note: -but the system can be used from preatty much all satellites from 20mhz up to 10ghz (it depends of what sith you buy)
+
