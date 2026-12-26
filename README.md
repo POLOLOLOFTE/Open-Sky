@@ -41,11 +41,10 @@ i will suggest using python for this script because it's easier
 <img width="423" height="515" alt="Screenshot 2026-12-26 131104" src="https://github.com/user-attachments/assets/6d998ed2-ab71-461b-8465-ef79af40ebf2" />
 <img width="695" height="487" alt="Screenshot 2026-12-26 131047" src="https://github.com/user-attachments/assets/bf620349-201a-4389-92fb-77e747ae9de7" />
 
-
+<img width="734" height="650" alt="Screenshot 2026-12-26 132542" src="https://github.com/user-attachments/assets/8f7e2dae-e035-45fd-8bde-ded533a40c16" />
 <img width="788" height="762" alt="Screenshot 2026-12-26 132603" src="https://github.com/user-attachments/assets/6d575d46-b779-4c49-8891-68d030821098" />
 <img width="631" height="281" alt="Screenshot 2026-12-26 132615" src="https://github.com/user-attachments/assets/dcb7661b-be18-482c-98c7-2126f35584e0" />
 <img width="738" height="399" alt="Screenshot 2026-12-26 132552" src="https://github.com/user-attachments/assets/0618b1c8-f0a6-486b-818c-f0144e0e2370" />
-<img width="734" height="650" alt="Screenshot 2026-12-26 132542" src="https://github.com/user-attachments/assets/8f7e2dae-e035-45fd-8bde-ded533a40c16" />
 <img width="752" height="815" alt="Screenshot 2026-12-26 132625" src="https://github.com/user-attachments/assets/0e47fb3d-2dab-44e7-8f7c-bdcb4a44421b" />
 
 
