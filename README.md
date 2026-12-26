@@ -34,3 +34,18 @@ so basically it's a thing that can hear, but it cannot hear what you need in a r
 i will suggest using python for this script because it's easier
 
 # gallery
+<img width="575" height="461" alt="Screenshot 2026-12-26 131033" src="https://github.com/user-attachments/assets/11c2790c-5edf-47ed-a9be-43f75c8eaa0d" />
+<img width="401" height="487" alt="Screenshot 2026-12-26 131225" src="https://github.com/user-attachments/assets/a872a736-4115-450b-bdcc-8d81fe961870" />
+<img width="359" height="534" alt="Screenshot 2026-12-26 131210" src="https://github.com/user-attachments/assets/d1efcf3c-acde-4315-a4cc-151ecc0e23a0" />
+<img width="365" height="530" alt="Screenshot 2026-12-26 131204" src="https://github.com/user-attachments/assets/4ef1dae3-1f80-4b79-8734-6fe8d6293562" />
+<img width="423" height="515" alt="Screenshot 2026-12-26 131104" src="https://github.com/user-attachments/assets/6d998ed2-ab71-461b-8465-ef79af40ebf2" />
+<img width="695" height="487" alt="Screenshot 2026-12-26 131047" src="https://github.com/user-attachments/assets/bf620349-201a-4389-92fb-77e747ae9de7" />
+<img width="752" height="815" alt="Screenshot 2026-12-26 132625" src="https://github.com/user-attachments/assets/0e47fb3d-2dab-44e7-8f7c-bdcb4a44421b" />
+<img width="631" height="281" alt="Screenshot 2026-12-26 132615" src="https://github.com/user-attachments/assets/dcb7661b-be18-482c-98c7-2126f35584e0" />
+<img width="788" height="762" alt="Screenshot 2026-12-26 132603" src="https://github.com/user-attachments/assets/6d575d46-b779-4c49-8891-68d030821098" />
+<img width="738" height="399" alt="Screenshot 2026-12-26 132552" src="https://github.com/user-attachments/assets/0618b1c8-f0a6-486b-818c-f0144e0e2370" />
+<img width="734" height="650" alt="Screenshot 2026-12-26 132542" src="https://github.com/user-attachments/assets/8f7e2dae-e035-45fd-8bde-ded533a40c16" />
+
+# **UNTESTED**
+**The code is UNTESTED and it's a work in progress so i will continue this project in the future buti got so many ideas that i need to pause it... in the future i might make a python script to use it along side the ESP32.**
+**And the clerances of the antenna are mabey wrong or it doesn't work like a parable so thake this project as a work in progress more than the final product**
