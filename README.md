@@ -8,8 +8,17 @@ the project is structred around the NOAA-21 a satellite that goes around the wor
 <img width="1842" height="729" alt="schematic" src="https://github.com/user-attachments/assets/e3677822-4fb0-4e28-8ce1-b25ee4758039" />
 it's preatty simple the antenna make a wave about 7.8ghz and itgoes straight to the mixer with all of theoise and other interferences from similar frequences
 
+## Antenna
+i have planned this on a colloidal antenna with the width of the band of 38.5mm
+
+and it's problly the best solution because it's cheap and it can hear a lot of things but you will need a grounded plate on the bottom of it or the external part of the parable and NOT on it
+
+but you can use what you like... it just need to have a band width of 38.5mm
+
 ## Assembly
+
 ### Things that you will need
+
 - All of the 3d parts for the antenna or at least the parable itself
 - the 3d parts for the box (opsional)
 - 2 bearing 30x40x20 i suggest for the skf ones
