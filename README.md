@@ -30,7 +30,6 @@ but you can use what you like... it just need to have a band width of 38.5mm
 - [Sinth for making noise!](https://it.aliexpress.com/item/1005009965611188.html?src=google&src=google&albch=shopping&acnt=742-864-1166&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=UneMJZVf&gclsrc=aw.ds&albagn=888888&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=it1005009965611188&ds_e_product_merchant_id=5851818325&ds_e_product_country=IT&ds_e_product_language=it&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=22642907402&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gad_campaignid=22642915187&gclid=CjwKCAiAlKrYBhBuEiwA4o3xowgQjzAKA0mIozG090ALO5l5r58hyOnKUMlxeh1Dptd1tKO43bGD7BoCa84QAvD_BwE) (just kidding for lowering the frequences)
 - more stuff like normal hardware like screws and stuff for fixing my errors, because it's untested
 ### How to assemble it
-first 3d and cad stuff:
 - assemble the opsional case for all of the eletronics (opsional)
 - assemble the body of the parable with the parable (if you use the 3d printing one of this project)
 > [Help?] You need to slide it in without the bearings and then put in the bearings. you can use a hammer for this, just be careful
